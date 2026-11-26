@@ -1,0 +1,8 @@
+{
+  "number": 2,
+  "title": "Сумма чисел от 1 до n",
+  "statement": "Дано целое число n (0 ≤ n ≤ 10⁶). Выведите сумму 1 + 2 + … + n.",
+  "reference_code": "n = int(input())\nprint(n * (n + 1) // 2)\n",
+  "input_spec": "n: int [0..10^6]",
+  "reference_language": "python"
+}

@@ -1,0 +1,20 @@
+# /etc/systemd/system/ai-modules.service — запуск без Docker
+# systemctl daemon-reload && systemctl enable --now ai-modules
+[Unit]
+Description=AI Modules — тренажёр блок-схем
+After=network.target
+
+[Service]
+Type=simple
+User=aimodules
+WorkingDirectory=/opt/ai-modules/backend
+EnvironmentFile=-/opt/ai-modules/.env
+Environment=DATA_DIR=/var/lib/ai-modules
+ExecStart=/opt/ai-modules/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8010 --workers 1 --proxy-headers
+Restart=on-failure
+# Ограничения для процессов тестирующей системы
+LimitNPROC=1024
+TasksMax=1024
+
+[Install]
+WantedBy=multi-user.target

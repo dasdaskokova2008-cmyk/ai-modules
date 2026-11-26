@@ -1,0 +1,167 @@
+{
+  "format": "fcj",
+  "version": 1,
+  "meta": {
+    "task_id": 6,
+    "title": "Количество чётных чисел"
+  },
+  "nodes": [
+    {
+      "id": "s",
+      "type": "start",
+      "label": "Начало",
+      "x": 230,
+      "y": 40,
+      "w": 180,
+      "h": 50
+    },
+    {
+      "id": "in",
+      "type": "input",
+      "label": "ввод n",
+      "x": 230,
+      "y": 150,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "p0",
+      "type": "process",
+      "label": "k := 0",
+      "x": 230,
+      "y": 260,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "L",
+      "type": "loop",
+      "label": "для i от 1 до n",
+      "x": 230,
+      "y": 370,
+      "w": 180,
+      "h": 70
+    },
+    {
+      "id": "ia",
+      "type": "input",
+      "label": "ввод x",
+      "x": 230,
+      "y": 480,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "d",
+      "type": "decision",
+      "label": "x mod 2 = 0?",
+      "x": 230,
+      "y": 590,
+      "w": 180,
+      "h": 90
+    },
+    {
+      "id": "p1",
+      "type": "process",
+      "label": "k := k + 1",
+      "x": 30,
+      "y": 700,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "o",
+      "type": "output",
+      "label": "вывод k",
+      "x": 510,
+      "y": 480,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "label": "Конец",
+      "x": 510,
+      "y": 590,
+      "w": 180,
+      "h": 50
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "s",
+      "target": "in",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e2",
+      "source": "in",
+      "target": "p0",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e3",
+      "source": "p0",
+      "target": "L",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e4",
+      "source": "L",
+      "target": "ia",
+      "branch": "body",
+      "sourceHandle": "body",
+      "label": ""
+    },
+    {
+      "id": "e5",
+      "source": "ia",
+      "target": "d",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e6",
+      "source": "d",
+      "target": "p1",
+      "branch": "true",
+      "sourceHandle": "left",
+      "label": "Да"
+    },
+    {
+      "id": "e7",
+      "source": "d",
+      "target": "L",
+      "branch": "false",
+      "sourceHandle": "right",
+      "label": "Нет"
+    },
+    {
+      "id": "e8",
+      "source": "p1",
+      "target": "L",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e9",
+      "source": "L",
+      "target": "o",
+      "branch": "exit",
+      "sourceHandle": "exit",
+      "label": ""
+    },
+    {
+      "id": "e10",
+      "source": "o",
+      "target": "end",
+      "sourceHandle": "out",
+      "label": ""
+    }
+  ]
+}

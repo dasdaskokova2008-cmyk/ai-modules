@@ -1,0 +1,8 @@
+{
+  "number": 6,
+  "title": "Количество чётных чисел",
+  "statement": "Дано натуральное n (1 ≤ n ≤ 10⁵), затем n целых чисел a_i (|a_i| ≤ 10⁹). Выведите, сколько среди них чётных.",
+  "reference_code": "n = int(input())\na = list(map(int, input().split()))\nprint(sum(1 for x in a if x % 2 == 0))\n",
+  "input_spec": "n: int [1..10^5]\na: int[n] [-10^9..10^9]",
+  "reference_language": "python"
+}

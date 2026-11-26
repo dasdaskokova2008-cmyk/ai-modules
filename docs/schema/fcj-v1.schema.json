@@ -1,0 +1,224 @@
+{
+  "$defs": {
+    "FcjEdge": {
+      "properties": {
+        "id": {
+          "description": "Уникальный идентификатор связи",
+          "title": "Id",
+          "type": "string"
+        },
+        "source": {
+          "description": "id блока, из которого выходит связь",
+          "title": "Source",
+          "type": "string"
+        },
+        "target": {
+          "description": "id блока, в который входит связь (всегда сверху)",
+          "title": "Target",
+          "type": "string"
+        },
+        "sourceHandle": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Сторона выхода: out|left|right|bottom|body|exit",
+          "title": "Sourcehandle"
+        },
+        "branch": {
+          "anyOf": [
+            {
+              "enum": [
+                "true",
+                "false",
+                "case",
+                "default",
+                "body",
+                "exit"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Смысл ветви: true/false (условие), case/default (выбор), body/exit (цикл)",
+          "title": "Branch"
+        },
+        "label": {
+          "default": "",
+          "description": "Подпись на связи (для ветви case — значения через запятую)",
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "target"
+      ],
+      "title": "FcjEdge",
+      "type": "object"
+    },
+    "FcjMeta": {
+      "properties": {
+        "task_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Task Id"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Title"
+        },
+        "updated_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Updated At"
+        },
+        "editor": {
+          "default": "ai-modules",
+          "title": "Editor",
+          "type": "string"
+        }
+      },
+      "title": "FcjMeta",
+      "type": "object"
+    },
+    "FcjNode": {
+      "properties": {
+        "id": {
+          "description": "Уникальный идентификатор блока",
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "description": "Тип блока: start — Начало, end — Конец, process — Действие (прямоугольник), input — Ввод данных (параллелограмм), output — Вывод данных (параллелограмм), decision — Условие (ромб), switch — Множественный выбор (ромб с несколькими выходами), loop — Цикл «для» (шестиугольник)",
+          "enum": [
+            "start",
+            "end",
+            "process",
+            "input",
+            "output",
+            "decision",
+            "switch",
+            "loop"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "label": {
+          "default": "",
+          "description": "Текст внутри блока (язык подписей, см. документацию)",
+          "title": "Label",
+          "type": "string"
+        },
+        "x": {
+          "default": 0,
+          "description": "Координата X левого верхнего угла на холсте",
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "default": 0,
+          "description": "Координата Y левого верхнего угла на холсте",
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Ширина блока (необязательно)",
+          "title": "W"
+        },
+        "h": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Высота блока (необязательно)",
+          "title": "H"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ],
+      "title": "FcjNode",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "format": {
+      "const": "fcj",
+      "default": "fcj",
+      "title": "Format",
+      "type": "string"
+    },
+    "version": {
+      "const": 1,
+      "default": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "meta": {
+      "$ref": "#/$defs/FcjMeta"
+    },
+    "nodes": {
+      "items": {
+        "$ref": "#/$defs/FcjNode"
+      },
+      "title": "Nodes",
+      "type": "array"
+    },
+    "edges": {
+      "items": {
+        "$ref": "#/$defs/FcjEdge"
+      },
+      "title": "Edges",
+      "type": "array"
+    }
+  },
+  "title": "FcjDocument",
+  "type": "object"
+}

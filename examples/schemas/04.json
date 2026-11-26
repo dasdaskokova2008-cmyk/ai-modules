@@ -1,0 +1,134 @@
+{
+  "format": "fcj",
+  "version": 1,
+  "meta": {
+    "task_id": 4,
+    "title": "Будни или выходной"
+  },
+  "nodes": [
+    {
+      "id": "s",
+      "type": "start",
+      "label": "Начало",
+      "x": 230,
+      "y": 40,
+      "w": 180,
+      "h": 50
+    },
+    {
+      "id": "in",
+      "type": "input",
+      "label": "ввод d",
+      "x": 230,
+      "y": 150,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "sw",
+      "type": "switch",
+      "label": "d",
+      "x": 230,
+      "y": 260,
+      "w": 180,
+      "h": 90
+    },
+    {
+      "id": "o1",
+      "type": "output",
+      "label": "вывод \"будни\"",
+      "x": 30,
+      "y": 370,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "o2",
+      "type": "output",
+      "label": "вывод \"выходной\"",
+      "x": 230,
+      "y": 370,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "o3",
+      "type": "output",
+      "label": "вывод \"ошибка\"",
+      "x": 430,
+      "y": 370,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "label": "Конец",
+      "x": 230,
+      "y": 480,
+      "w": 180,
+      "h": 50
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "s",
+      "target": "in",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e2",
+      "source": "in",
+      "target": "sw",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e3",
+      "source": "sw",
+      "target": "o1",
+      "branch": "case",
+      "sourceHandle": "left",
+      "label": "1, 2, 3, 4, 5"
+    },
+    {
+      "id": "e4",
+      "source": "sw",
+      "target": "o2",
+      "branch": "case",
+      "sourceHandle": "bottom",
+      "label": "6, 7"
+    },
+    {
+      "id": "e5",
+      "source": "sw",
+      "target": "o3",
+      "branch": "default",
+      "sourceHandle": "right",
+      "label": "иначе"
+    },
+    {
+      "id": "e6",
+      "source": "o1",
+      "target": "end",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e7",
+      "source": "o2",
+      "target": "end",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e8",
+      "source": "o3",
+      "target": "end",
+      "sourceHandle": "out",
+      "label": ""
+    }
+  ]
+}

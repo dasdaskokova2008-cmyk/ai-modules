@@ -1,0 +1,1275 @@
+{
+  "date": "2026-10-30",
+  "provider": "OVHcloud AI Endpoints (без ключа) / Mistral-Small-3.2-24B-Instruct-2506",
+  "tasks": {
+    "1": {
+      "title": "Максимум из двух чисел",
+      "spec": {
+        "heuristic": {
+          "ok": true,
+          "ms": 1.37,
+          "matches_manual": true,
+          "error": null,
+          "spec": "a: int [-10^9..10^9]; b: int [-10^9..10^9]"
+        },
+        "llm": {
+          "ok": true,
+          "ms": 1998.57,
+          "matches_manual": true,
+          "error": null,
+          "spec": "a: int [-10^9..10^9]; b: int [-10^9..10^9]"
+        }
+      },
+      "testgen": {
+        "hypothesis": {
+          "ok": true,
+          "ms": 685.43,
+          "error": null,
+          "tests": 100,
+          "categories": 12,
+          "unique_outputs": 58,
+          "max_input_chars": 24,
+          "discarded": 0,
+          "ai_cases": null,
+          "ai_invalid": null,
+          "boundary_cases": 39,
+          "mutation_score": 0.8,
+          "mutants_killed": "4/5",
+          "surviving": [
+            "сравнение Gt → GtE"
+          ]
+        },
+        "llm": {
+          "ok": true,
+          "ms": 64356.62,
+          "error": null,
+          "tests": 100,
+          "categories": 4,
+          "unique_outputs": 58,
+          "max_input_chars": 24,
+          "discarded": 0,
+          "ai_cases": 20,
+          "ai_invalid": 4,
+          "boundary_cases": null,
+          "mutation_score": 0.8,
+          "mutants_killed": "4/5",
+          "surviving": [
+            "сравнение Gt → GtE"
+          ]
+        }
+      },
+      "validator": {
+        "algorithm": {
+          "correct": {
+            "ok": true,
+            "ms": 21.48,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.3,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.26,
+            "detected": true,
+            "rules": [
+              "S05",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "networkx": {
+          "correct": {
+            "ok": true,
+            "ms": 80.01,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.55,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.45,
+            "detected": true,
+            "rules": [
+              "S05",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "llm": {
+          "correct": {
+            "ok": true,
+            "ms": 4589.62,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 30348.75,
+            "detected": false,
+            "rules": [],
+            "error": null
+          },
+          "S05": {
+            "ms": 30062.54,
+            "detected": false,
+            "rules": [],
+            "error": null
+          }
+        },
+        "hybrid": {
+          "correct": {
+            "ok": true,
+            "ms": 29596.43,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          }
+        }
+      },
+      "pseudocode": {
+        "structural": {
+          "ok": true,
+          "ms": 1.17,
+          "error": null,
+          "lines": 8,
+          "statements": 4,
+          "lines_linked_to_blocks": 6,
+          "warnings": 0
+        },
+        "llm": {
+          "ok": true,
+          "ms": 27583.75,
+          "error": null,
+          "lines": 8,
+          "statements": 4,
+          "lines_linked_to_blocks": 0,
+          "warnings": 0,
+          "identical_to_structural": true
+        }
+      },
+      "translator": {
+        "transpiler:python": {
+          "ok": true,
+          "ms": 97.39,
+          "error": null,
+          "compiled": true,
+          "lines": 30,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 17.1
+        },
+        "llm:python": {
+          "ok": true,
+          "ms": 30991.18,
+          "error": null,
+          "compiled": true,
+          "lines": 5,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 20.9
+        },
+        "transpiler:cpp": {
+          "ok": true,
+          "ms": 397.45,
+          "error": null,
+          "compiled": true,
+          "lines": 21,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 6.7
+        },
+        "llm:cpp": {
+          "ok": true,
+          "ms": 28050.28,
+          "error": null,
+          "compiled": true,
+          "lines": 12,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 5.4
+        }
+      }
+    },
+    "2": {
+      "title": "Сумма чисел от 1 до n",
+      "spec": {
+        "heuristic": {
+          "ok": true,
+          "ms": 0.33,
+          "matches_manual": true,
+          "error": null,
+          "spec": "n: int [0..10^6]"
+        },
+        "llm": {
+          "ok": true,
+          "ms": 28075.16,
+          "matches_manual": true,
+          "error": null,
+          "spec": "n: int [0..10^6]"
+        }
+      },
+      "testgen": {
+        "hypothesis": {
+          "ok": true,
+          "ms": 646.15,
+          "error": null,
+          "tests": 100,
+          "categories": 6,
+          "unique_outputs": 100,
+          "max_input_chars": 8,
+          "discarded": 0,
+          "ai_cases": null,
+          "ai_invalid": null,
+          "boundary_cases": 7,
+          "mutation_score": 1.0,
+          "mutants_killed": "7/7",
+          "surviving": []
+        },
+        "llm": {
+          "ok": true,
+          "ms": 53141.68,
+          "error": null,
+          "tests": 100,
+          "categories": 6,
+          "unique_outputs": 100,
+          "max_input_chars": 8,
+          "discarded": 0,
+          "ai_cases": 16,
+          "ai_invalid": 9,
+          "boundary_cases": null,
+          "mutation_score": 1.0,
+          "mutants_killed": "7/7",
+          "surviving": []
+        }
+      },
+      "validator": {
+        "algorithm": {
+          "correct": {
+            "ok": true,
+            "ms": 0.93,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.33,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.32,
+            "detected": true,
+            "rules": [
+              "S04",
+              "S05",
+              "S06",
+              "S11",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "networkx": {
+          "correct": {
+            "ok": true,
+            "ms": 1.23,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.61,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.78,
+            "detected": true,
+            "rules": [
+              "S04",
+              "S05",
+              "S06",
+              "S11",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "llm": {
+          "correct": {
+            "ok": true,
+            "ms": 5257.06,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 31601.84,
+            "detected": true,
+            "rules": [
+              "L02",
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 27697.41,
+            "detected": false,
+            "rules": [],
+            "error": null
+          }
+        },
+        "hybrid": {
+          "correct": {
+            "ok": true,
+            "ms": 31281.38,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          }
+        }
+      },
+      "pseudocode": {
+        "structural": {
+          "ok": true,
+          "ms": 0.98,
+          "error": null,
+          "lines": 8,
+          "statements": 5,
+          "lines_linked_to_blocks": 6,
+          "warnings": 0
+        },
+        "llm": {
+          "ok": true,
+          "ms": 29228.15,
+          "error": null,
+          "lines": 8,
+          "statements": 5,
+          "lines_linked_to_blocks": 0,
+          "warnings": 0,
+          "identical_to_structural": true
+        }
+      },
+      "translator": {
+        "transpiler:python": {
+          "ok": true,
+          "ms": 93.34,
+          "error": null,
+          "compiled": true,
+          "lines": 30,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 38.2
+        },
+        "llm:python": {
+          "ok": true,
+          "ms": 36794.34,
+          "error": null,
+          "compiled": true,
+          "lines": 5,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 55.2
+        },
+        "transpiler:cpp": {
+          "ok": true,
+          "ms": 347.92,
+          "error": null,
+          "compiled": true,
+          "lines": 21,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 9.0
+        },
+        "llm:cpp": {
+          "ok": true,
+          "ms": 25674.92,
+          "error": null,
+          "compiled": true,
+          "lines": 12,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 7.4
+        }
+      }
+    },
+    "3": {
+      "title": "Количество цифр числа",
+      "spec": {
+        "heuristic": {
+          "ok": false,
+          "ms": 0.15,
+          "matches_manual": false,
+          "error": "Эвристика не смогла определить формат ввода: в эталонном коде не найдено чтение входных данных. Выберите ИИ-анализ или задайте спецификацию вручную",
+          "spec": null
+        },
+        "llm": {
+          "ok": true,
+          "ms": 23678.82,
+          "matches_manual": false,
+          "error": null,
+          "spec": "n: str [1..19] alphabet=0123456789"
+        }
+      },
+      "testgen": {
+        "hypothesis": {
+          "ok": true,
+          "ms": 664.27,
+          "error": null,
+          "tests": 100,
+          "categories": 6,
+          "unique_outputs": 9,
+          "max_input_chars": 20,
+          "discarded": 0,
+          "ai_cases": null,
+          "ai_invalid": null,
+          "boundary_cases": 7,
+          "mutation_score": 1.0,
+          "mutants_killed": "7/7",
+          "surviving": []
+        },
+        "llm": {
+          "ok": true,
+          "ms": 58531.0,
+          "error": null,
+          "tests": 100,
+          "categories": 2,
+          "unique_outputs": 9,
+          "max_input_chars": 20,
+          "discarded": 0,
+          "ai_cases": 8,
+          "ai_invalid": 17,
+          "boundary_cases": null,
+          "mutation_score": 1.0,
+          "mutants_killed": "7/7",
+          "surviving": []
+        }
+      },
+      "validator": {
+        "algorithm": {
+          "correct": {
+            "ok": true,
+            "ms": 0.89,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.36,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.37,
+            "detected": true,
+            "rules": [
+              "S04",
+              "S05",
+              "S06",
+              "S11",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "networkx": {
+          "correct": {
+            "ok": true,
+            "ms": 1.4,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.75,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.78,
+            "detected": true,
+            "rules": [
+              "S04",
+              "S05",
+              "S06",
+              "S11",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "llm": {
+          "correct": {
+            "ok": true,
+            "ms": 5796.77,
+            "false_errors": 2,
+            "error": null,
+            "rules": [
+              "A01",
+              "D01",
+              "D02"
+            ]
+          },
+          "L07": {
+            "ms": 32935.68,
+            "detected": true,
+            "rules": [
+              "L02",
+              "L06",
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 25217.33,
+            "detected": true,
+            "rules": [
+              "D01",
+              "D02"
+            ],
+            "error": null
+          }
+        },
+        "hybrid": {
+          "correct": {
+            "ok": true,
+            "ms": 29469.81,
+            "false_errors": 0,
+            "error": null,
+            "rules": [
+              "A01"
+            ]
+          }
+        }
+      },
+      "pseudocode": {
+        "structural": {
+          "ok": true,
+          "ms": 0.59,
+          "error": null,
+          "lines": 9,
+          "statements": 6,
+          "lines_linked_to_blocks": 6,
+          "warnings": 0
+        },
+        "llm": {
+          "ok": true,
+          "ms": 29615.28,
+          "error": null,
+          "lines": 13,
+          "statements": 9,
+          "lines_linked_to_blocks": 0,
+          "warnings": 0,
+          "identical_to_structural": false
+        }
+      },
+      "translator": {
+        "transpiler:python": {
+          "ok": true,
+          "ms": 92.78,
+          "error": null,
+          "compiled": true,
+          "lines": 33,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 17.3
+        },
+        "llm:python": {
+          "ok": true,
+          "ms": 31976.53,
+          "error": null,
+          "compiled": true,
+          "lines": 6,
+          "tests_passed_percent": 98.0,
+          "tests_verdict": "WA",
+          "tests_max_time_ms": 18.6
+        },
+        "transpiler:cpp": {
+          "ok": true,
+          "ms": 268.57,
+          "error": null,
+          "compiled": true,
+          "lines": 29,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 4.5
+        },
+        "llm:cpp": {
+          "ok": true,
+          "ms": 26663.86,
+          "error": null,
+          "compiled": true,
+          "lines": 13,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 8.1
+        }
+      }
+    },
+    "4": {
+      "title": "Будни или выходной",
+      "spec": {
+        "heuristic": {
+          "ok": true,
+          "ms": 0.36,
+          "matches_manual": true,
+          "error": null,
+          "spec": "d: int [-100..100]"
+        },
+        "llm": {
+          "ok": true,
+          "ms": 28001.16,
+          "matches_manual": true,
+          "error": null,
+          "spec": "d: int [-100..100]"
+        }
+      },
+      "testgen": {
+        "hypothesis": {
+          "ok": true,
+          "ms": 650.69,
+          "error": null,
+          "tests": 100,
+          "categories": 8,
+          "unique_outputs": 3,
+          "max_input_chars": 5,
+          "discarded": 0,
+          "ai_cases": null,
+          "ai_invalid": null,
+          "boundary_cases": 12,
+          "mutation_score": 0.8,
+          "mutants_killed": "8/10",
+          "surviving": [
+            "константа 5 → 6",
+            "константа 6 → 7"
+          ]
+        },
+        "llm": {
+          "ok": true,
+          "ms": 38017.36,
+          "error": null,
+          "tests": 100,
+          "categories": 5,
+          "unique_outputs": 3,
+          "max_input_chars": 5,
+          "discarded": 0,
+          "ai_cases": 14,
+          "ai_invalid": 2,
+          "boundary_cases": null,
+          "mutation_score": 1.0,
+          "mutants_killed": "10/10",
+          "surviving": []
+        }
+      },
+      "validator": {
+        "algorithm": {
+          "correct": {
+            "ok": true,
+            "ms": 0.81,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.29,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.27,
+            "detected": true,
+            "rules": [
+              "S05",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "networkx": {
+          "correct": {
+            "ok": true,
+            "ms": 0.96,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.49,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.56,
+            "detected": true,
+            "rules": [
+              "S05",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "llm": {
+          "correct": {
+            "ok": true,
+            "ms": 17475.64,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 31678.14,
+            "detected": true,
+            "rules": [
+              "L06"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 28633.15,
+            "detected": false,
+            "rules": [],
+            "error": null
+          }
+        },
+        "hybrid": {
+          "correct": {
+            "ok": true,
+            "ms": 30260.01,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          }
+        }
+      },
+      "pseudocode": {
+        "structural": {
+          "ok": true,
+          "ms": 1.25,
+          "error": null,
+          "lines": 11,
+          "statements": 5,
+          "lines_linked_to_blocks": 9,
+          "warnings": 0
+        },
+        "llm": {
+          "ok": true,
+          "ms": 30530.58,
+          "error": null,
+          "lines": 11,
+          "statements": 5,
+          "lines_linked_to_blocks": 0,
+          "warnings": 0,
+          "identical_to_structural": true
+        }
+      },
+      "translator": {
+        "transpiler:python": {
+          "ok": true,
+          "ms": 69.63,
+          "error": null,
+          "compiled": true,
+          "lines": 32,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 18.4
+        },
+        "llm:python": {
+          "ok": true,
+          "ms": 29067.27,
+          "error": null,
+          "compiled": true,
+          "lines": 7,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 17.1
+        },
+        "transpiler:cpp": {
+          "ok": true,
+          "ms": 252.42,
+          "error": null,
+          "compiled": true,
+          "lines": 35,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 8.4
+        },
+        "llm:cpp": {
+          "ok": true,
+          "ms": 31513.72,
+          "error": null,
+          "compiled": true,
+          "lines": 15,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 7.2
+        }
+      }
+    },
+    "5": {
+      "title": "Поиск числа",
+      "spec": {
+        "heuristic": {
+          "ok": true,
+          "ms": 0.6,
+          "matches_manual": true,
+          "error": null,
+          "spec": "n: int [1..10^3]; x: int [-10..10]\na: int[1..100] [-10..10]"
+        },
+        "llm": {
+          "ok": true,
+          "ms": 26342.7,
+          "matches_manual": true,
+          "error": null,
+          "spec": "n: int [1..10^3]; x: int [-10..10]\na: int[n] [-10..10]"
+        }
+      },
+      "testgen": {
+        "hypothesis": {
+          "ok": true,
+          "ms": 840.23,
+          "error": null,
+          "tests": 100,
+          "categories": 17,
+          "unique_outputs": 17,
+          "max_input_chars": 3008,
+          "discarded": 0,
+          "ai_cases": null,
+          "ai_invalid": null,
+          "boundary_cases": 31,
+          "mutation_score": 1.0,
+          "mutants_killed": "10/10",
+          "surviving": []
+        },
+        "llm": {
+          "ok": true,
+          "ms": 159694.04,
+          "error": null,
+          "tests": 100,
+          "categories": 19,
+          "unique_outputs": 13,
+          "max_input_chars": 232,
+          "discarded": 0,
+          "ai_cases": 18,
+          "ai_invalid": 2,
+          "boundary_cases": null,
+          "mutation_score": 1.0,
+          "mutants_killed": "10/10",
+          "surviving": []
+        }
+      },
+      "validator": {
+        "algorithm": {
+          "correct": {
+            "ok": true,
+            "ms": 0.88,
+            "false_errors": 0,
+            "error": null,
+            "rules": [
+              "S17"
+            ]
+          },
+          "L07": {
+            "ms": 0.34,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.33,
+            "detected": true,
+            "rules": [
+              "S04",
+              "S05",
+              "S06",
+              "S11",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "networkx": {
+          "correct": {
+            "ok": true,
+            "ms": 1.17,
+            "false_errors": 0,
+            "error": null,
+            "rules": [
+              "S17"
+            ]
+          },
+          "L07": {
+            "ms": 0.61,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.68,
+            "detected": true,
+            "rules": [
+              "S04",
+              "S05",
+              "S06",
+              "S11",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "llm": {
+          "correct": {
+            "ok": true,
+            "ms": 5818.71,
+            "false_errors": 0,
+            "error": null,
+            "rules": [
+              "D03",
+              "S17"
+            ]
+          },
+          "L07": {
+            "ms": 35573.7,
+            "detected": true,
+            "rules": [
+              "D02",
+              "S07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 30584.17,
+            "detected": true,
+            "rules": [
+              "D02",
+              "S02",
+              "S04"
+            ],
+            "error": null
+          }
+        },
+        "hybrid": {
+          "correct": {
+            "ok": true,
+            "ms": 21131.84,
+            "false_errors": 0,
+            "error": null,
+            "rules": [
+              "A01",
+              "S17"
+            ]
+          }
+        }
+      },
+      "pseudocode": {
+        "structural": {
+          "ok": true,
+          "ms": 0.96,
+          "error": null,
+          "lines": 11,
+          "statements": 7,
+          "lines_linked_to_blocks": 9,
+          "warnings": 0
+        },
+        "llm": {
+          "ok": true,
+          "ms": 33105.94,
+          "error": null,
+          "lines": 11,
+          "statements": 7,
+          "lines_linked_to_blocks": 0,
+          "warnings": 0,
+          "identical_to_structural": true
+        }
+      },
+      "translator": {
+        "transpiler:python": {
+          "ok": true,
+          "ms": 81.47,
+          "error": null,
+          "compiled": true,
+          "lines": 32,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 20.1
+        },
+        "llm:python": {
+          "ok": true,
+          "ms": 26040.27,
+          "error": null,
+          "compiled": true,
+          "lines": 8,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 20.3
+        },
+        "transpiler:cpp": {
+          "ok": true,
+          "ms": 256.2,
+          "error": null,
+          "compiled": true,
+          "lines": 24,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 13.8
+        },
+        "llm:cpp": {
+          "ok": true,
+          "ms": 33859.17,
+          "error": null,
+          "compiled": true,
+          "lines": 17,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 7.9
+        }
+      }
+    },
+    "6": {
+      "title": "Количество чётных чисел",
+      "spec": {
+        "heuristic": {
+          "ok": true,
+          "ms": 0.4,
+          "matches_manual": true,
+          "error": null,
+          "spec": "n: int [1..10^5]\na: int[n] [-10^9..10^9]"
+        },
+        "llm": {
+          "ok": true,
+          "ms": 23062.11,
+          "matches_manual": true,
+          "error": null,
+          "spec": "n: int [1..10^5]\na: int[n] [-10^9..10^9]"
+        }
+      },
+      "testgen": {
+        "hypothesis": {
+          "ok": true,
+          "ms": 1084.41,
+          "error": null,
+          "tests": 100,
+          "categories": 16,
+          "unique_outputs": 44,
+          "max_input_chars": 1100007,
+          "discarded": 0,
+          "ai_cases": null,
+          "ai_invalid": null,
+          "boundary_cases": 27,
+          "mutation_score": 1.0,
+          "mutants_killed": "10/10",
+          "surviving": []
+        },
+        "llm": {
+          "ok": true,
+          "ms": 66113.6,
+          "error": null,
+          "tests": 100,
+          "categories": 5,
+          "unique_outputs": 34,
+          "max_input_chars": 978,
+          "discarded": 0,
+          "ai_cases": 8,
+          "ai_invalid": 16,
+          "boundary_cases": null,
+          "mutation_score": 1.0,
+          "mutants_killed": "10/10",
+          "surviving": []
+        }
+      },
+      "validator": {
+        "algorithm": {
+          "correct": {
+            "ok": true,
+            "ms": 1.02,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.47,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.43,
+            "detected": true,
+            "rules": [
+              "S04",
+              "S05",
+              "S06",
+              "S11",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "networkx": {
+          "correct": {
+            "ok": true,
+            "ms": 1.32,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 0.73,
+            "detected": true,
+            "rules": [
+              "L07"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 0.87,
+            "detected": true,
+            "rules": [
+              "S04",
+              "S05",
+              "S06",
+              "S11",
+              "S12"
+            ],
+            "error": null
+          }
+        },
+        "llm": {
+          "correct": {
+            "ok": true,
+            "ms": 2244.68,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          },
+          "L07": {
+            "ms": 35500.3,
+            "detected": true,
+            "rules": [
+              "L02",
+              "L06"
+            ],
+            "error": null
+          },
+          "S05": {
+            "ms": 28477.21,
+            "detected": false,
+            "rules": [],
+            "error": null
+          }
+        },
+        "hybrid": {
+          "correct": {
+            "ok": true,
+            "ms": 31019.42,
+            "false_errors": 0,
+            "error": null,
+            "rules": []
+          }
+        }
+      },
+      "pseudocode": {
+        "structural": {
+          "ok": true,
+          "ms": 1.32,
+          "error": null,
+          "lines": 11,
+          "statements": 7,
+          "lines_linked_to_blocks": 9,
+          "warnings": 0
+        },
+        "llm": {
+          "ok": true,
+          "ms": 27638.95,
+          "error": null,
+          "lines": 11,
+          "statements": 7,
+          "lines_linked_to_blocks": 0,
+          "warnings": 0,
+          "identical_to_structural": true
+        }
+      },
+      "translator": {
+        "transpiler:python": {
+          "ok": true,
+          "ms": 70.93,
+          "error": null,
+          "compiled": true,
+          "lines": 32,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 41.2
+        },
+        "llm:python": {
+          "ok": true,
+          "ms": 26883.81,
+          "error": null,
+          "compiled": true,
+          "lines": 7,
+          "tests_passed_percent": 10.0,
+          "tests_verdict": "RE",
+          "tests_max_time_ms": 21.2
+        },
+        "transpiler:cpp": {
+          "ok": true,
+          "ms": 365.45,
+          "error": null,
+          "compiled": true,
+          "lines": 31,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 136.2
+        },
+        "llm:cpp": {
+          "ok": true,
+          "ms": 29096.61,
+          "error": null,
+          "compiled": true,
+          "lines": 17,
+          "tests_passed_percent": 100.0,
+          "tests_verdict": "OK",
+          "tests_max_time_ms": 142.6
+        }
+      }
+    }
+  }
+}

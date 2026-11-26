@@ -1,0 +1,8 @@
+{
+  "number": 3,
+  "title": "Количество цифр числа",
+  "statement": "Дано целое неотрицательное число n (0 ≤ n ≤ 10¹⁸). Выведите количество цифр в его десятичной записи.",
+  "reference_code": "print(len(input().strip()))\n",
+  "input_spec": "n: int [0..10^18]",
+  "reference_language": "python"
+}

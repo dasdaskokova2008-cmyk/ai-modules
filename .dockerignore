@@ -1,0 +1,15 @@
+**/node_modules
+**/.venv
+**/__pycache__
+**/*.pyc
+frontend/dist
+data
+.git
+.playwright-mcp
+.claude
+.env
+docs
+
+.windows-deps
+.local-python*
+server.*.log

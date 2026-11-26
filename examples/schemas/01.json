@@ -1,0 +1,110 @@
+{
+  "format": "fcj",
+  "version": 1,
+  "meta": {
+    "task_id": 1,
+    "title": "Максимум из двух чисел"
+  },
+  "nodes": [
+    {
+      "id": "s",
+      "type": "start",
+      "label": "Начало",
+      "x": 230,
+      "y": 40,
+      "w": 180,
+      "h": 50
+    },
+    {
+      "id": "in",
+      "type": "input",
+      "label": "ввод a, b",
+      "x": 230,
+      "y": 150,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "d",
+      "type": "decision",
+      "label": "a > b?",
+      "x": 230,
+      "y": 260,
+      "w": 180,
+      "h": 90
+    },
+    {
+      "id": "o1",
+      "type": "output",
+      "label": "вывод a",
+      "x": 30,
+      "y": 370,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "o2",
+      "type": "output",
+      "label": "вывод b",
+      "x": 430,
+      "y": 370,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "label": "Конец",
+      "x": 230,
+      "y": 480,
+      "w": 180,
+      "h": 50
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "s",
+      "target": "in",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e2",
+      "source": "in",
+      "target": "d",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e3",
+      "source": "d",
+      "target": "o1",
+      "branch": "true",
+      "sourceHandle": "left",
+      "label": "Да"
+    },
+    {
+      "id": "e4",
+      "source": "d",
+      "target": "o2",
+      "branch": "false",
+      "sourceHandle": "right",
+      "label": "Нет"
+    },
+    {
+      "id": "e5",
+      "source": "o1",
+      "target": "end",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e6",
+      "source": "o2",
+      "target": "end",
+      "sourceHandle": "out",
+      "label": ""
+    }
+  ]
+}

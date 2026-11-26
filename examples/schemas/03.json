@@ -1,0 +1,142 @@
+{
+  "format": "fcj",
+  "version": 1,
+  "meta": {
+    "task_id": 3,
+    "title": "Количество цифр числа"
+  },
+  "nodes": [
+    {
+      "id": "s",
+      "type": "start",
+      "label": "Начало",
+      "x": 230,
+      "y": 40,
+      "w": 180,
+      "h": 50
+    },
+    {
+      "id": "in",
+      "type": "input",
+      "label": "ввод n",
+      "x": 230,
+      "y": 150,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "p0",
+      "type": "process",
+      "label": "k := 0",
+      "x": 230,
+      "y": 260,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "p1",
+      "type": "process",
+      "label": "n := n div 10",
+      "x": 230,
+      "y": 370,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "p2",
+      "type": "process",
+      "label": "k := k + 1",
+      "x": 230,
+      "y": 480,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "d",
+      "type": "decision",
+      "label": "n = 0?",
+      "x": 230,
+      "y": 590,
+      "w": 180,
+      "h": 90
+    },
+    {
+      "id": "o",
+      "type": "output",
+      "label": "вывод k",
+      "x": 230,
+      "y": 700,
+      "w": 180,
+      "h": 60
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "label": "Конец",
+      "x": 230,
+      "y": 810,
+      "w": 180,
+      "h": 50
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "s",
+      "target": "in",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e2",
+      "source": "in",
+      "target": "p0",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e3",
+      "source": "p0",
+      "target": "p1",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e4",
+      "source": "p1",
+      "target": "p2",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e5",
+      "source": "p2",
+      "target": "d",
+      "sourceHandle": "out",
+      "label": ""
+    },
+    {
+      "id": "e6",
+      "source": "d",
+      "target": "o",
+      "branch": "true",
+      "sourceHandle": "bottom",
+      "label": "Да"
+    },
+    {
+      "id": "e7",
+      "source": "d",
+      "target": "p1",
+      "branch": "false",
+      "sourceHandle": "right",
+      "label": "Нет"
+    },
+    {
+      "id": "e8",
+      "source": "o",
+      "target": "end",
+      "sourceHandle": "out",
+      "label": ""
+    }
+  ]
+}

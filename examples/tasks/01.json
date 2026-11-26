@@ -1,0 +1,8 @@
+{
+  "number": 1,
+  "title": "Максимум из двух чисел",
+  "statement": "Даны два целых числа a и b (−10⁹ ≤ a, b ≤ 10⁹). Выведите большее из них.",
+  "reference_code": "a, b = map(int, input().split())\nprint(max(a, b))\n",
+  "input_spec": "a, b: int [-10^9..10^9]",
+  "reference_language": "python"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 5,
+  "title": "Поиск числа",
+  "statement": "Даны n и x (1 ≤ n ≤ 1000, |x| ≤ 10), затем n целых чисел a_i (|a_i| ≤ 10). Выведите номер (нумерация с 1) первого числа, равного x, или −1, если такого числа нет.",
+  "reference_code": "n, x = map(int, input().split())\na = list(map(int, input().split()))\nprint(a.index(x) + 1 if x in a else -1)\n",
+  "input_spec": "n: int [1..1000]; x: int [-10..10]\na: int[n] [-10..10]",
+  "reference_language": "python"
+}
